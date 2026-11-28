@@ -1,6 +1,6 @@
 # Hi, I'm Kartik 👋
 
-Senior cloud and Python backend engineer in Noida, India. 9+ years building event-driven AWS systems, Python APIs and GenAI data pipelines.
+AI/ML Engineer & AWS/GCP Cloud architect in Noida, India. 9+ years building event-driven AWS systems, Python APIs and GenAI data pipelines.
 
 I write about the *engineering trade-offs* behind these systems: cost, reliability and what I would do differently.
 
@@ -9,7 +9,7 @@ I write about the *engineering trade-offs* behind these systems: cost, reliabili
 - **Cloud and serverless:** AWS (Lambda, Step Functions, EventBridge, ECS/Fargate, Athena), Terraform, CI/CD
 - **Python backend:** FastAPI, RabbitMQ, SQLAlchemy, async processing, API security
 - **Applied GenAI:** RAG, Bedrock, vector search, MCP servers, document parsing
-- **Certified:** Google Cloud Professional Cloud Architect (2026)
+- **Certified:** [Google Cloud Professional Cloud Architect (2026)](https://www.credly.com/badges/d3023206-b8b8-453b-981a-c2d285a0f55c)
 
 ## Featured projects
 
